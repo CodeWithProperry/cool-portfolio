@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website for Your Name — a short overview of who I am, what I do, my work experience, and what I love."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top">Your Name</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#work">Experience</a>
+          <a href="#love">Interests</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow">Designer • Builder • Problem-solver</p>
+          <h1>Hi, I’m Your Name.</h1>
+          <p class="lead">
+            I create thoughtful digital experiences that feel simple, useful, and genuinely human.
+            I love turning ideas into clear products, polished systems, and memorable user journeys.
+          </p>
+          <div class="cta-row">
+            <a class="button primary" href="#work">View my work</a>
+            <a class="button secondary" href="#contact">Let’s connect</a>
+          </div>
+          <ul class="mini-stats" aria-label="Highlights">
+            <li><strong>+6</strong><span>Years building</span></li>
+            <li><strong>12</strong><span>Projects shipped</span></li>
+            <li><strong>3</strong><span>Core focus areas</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <div class="badge">Currently exploring</div>
+          <div class="card-stack">
+            <div class="stack-card main">
+              <span class="label">Focus</span>
+              <h3>Product design & digital experiences</h3>
+            </div>
+            <div class="stack-card secondary">
+              <span class="label">What I care about</span>
+              <p>Clarity, craft, systems, and getting the details right.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container section">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Who I am</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy card">
+            <p>
+              I’m a thoughtful creative and builder who enjoys shaping ideas into products that are both
+              useful and beautiful. My work sits at the intersection of design, communication, and product thinking.
+            </p>
+            <p>
+              I’m happiest when I’m solving unclear problems, making systems easier to understand, and helping
+              teams create experiences people actually enjoy using.
+            </p>
+          </div>
+
+          <div class="info-card card">
+            <h3>What I do</h3>
+            <ul>
+              <li>Design polished digital experiences</li>
+              <li>Turn ideas into clear product direction</li>
+              <li>Build simple, scalable systems</li>
+              <li>Collaborate with teams to ship better work</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="container section">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>My work</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Senior Product Designer</span>
+              <span class="date">2022 — Present</span>
+            </div>
+            <h3>Company Name</h3>
+            <p>
+              Lead strategic design work for customer-facing experiences, turning complex workflows into smoother,
+              more intuitive journeys.
+            </p>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Product Designer</span>
+              <span class="date">2019 — 2022</span>
+            </div>
+            <h3>Another Company</h3>
+            <p>
+              Designed onboarding, conversion, and growth experiences while partnering closely with product and engineering teams.
+            </p>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Designer / Creative</span>
+              <span class="date">2016 — 2019</span>
+            </div>
+            <h3>Earlier Role</h3>
+            <p>
+              Built brand and digital assets, developed visual systems, and helped turn marketing ideas into cohesive experiences.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="love" class="container section">
+        <div class="section-heading">
+          <p class="eyebrow">Interests</p>
+          <h2>What I love</h2>
+        </div>
+
+        <div class="love-grid">
+          <article class="love-card card">
+            <span class="tag">Creative</span>
+            <h3>Designing meaningful experiences</h3>
+            <p>I enjoy making things that feel intentional, warm, and easy to navigate.</p>
+          </article>
+
+          <article class="love-card card">
+            <span class="tag">Learning</span>
+            <h3>Exploring new ideas</h3>
+            <p>I love staying curious, reading widely, and learning from people with different perspectives.</p>
+          </article>
+
+          <article class="love-card card">
+            <span class="tag">Life</span>
+            <h3>Good coffee and thoughtful conversations</h3>
+            <p>Some of my best inspiration comes from real-life conversations, creative communities, and calm routines.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p class="eyebrow">Let’s work together</p>
+          <h2>Say hello.</h2>
+        </div>
+        <a class="button primary" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Your Name</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
