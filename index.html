@@ -1,182 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="barbie">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Your Name | Portfolio</title>
+    <title>Preeti | Personal Portfolio</title>
     <meta
       name="description"
-      content="Portfolio website for Your Name — a short overview of who I am, what I do, my work experience, and what I love."
+      content="Portfolio of Preeti — software engineer focused on backend systems, payments, and AI-driven engineering."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <video class="theme-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
     <div class="background-glow glow-one"></div>
     <div class="background-glow glow-two"></div>
+    <img class="wizarding-illustration" src="assets/wizarding-scene.svg" alt="" aria-hidden="true" />
+    <img class="theme-illustration christmas-illustration" src="assets/christmas-scene.svg" alt="" aria-hidden="true" />
 
     <header class="site-header">
       <div class="container nav-wrap">
-        <a class="brand" href="#top">Your Name</a>
-        <nav class="nav">
-          <a href="#about">About</a>
-          <a href="#work">Experience</a>
-          <a href="#love">Interests</a>
-          <a href="#contact">Contact</a>
+        <a class="brand" href="index.html" aria-label="Preeti, home">Preeti</a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="about.html">About</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html">Projects</a>
+          <a href="interests.html">Interests</a>
+          <a href="contact.html">Contact</a>
         </nav>
+        <div class="theme-picker">
+          <button class="theme-toggle" type="button" aria-expanded="false" aria-controls="theme-menu"><span aria-hidden="true">🎨</span> Themes <span class="theme-current" data-current-theme>Barbie</span><span class="theme-chevron" aria-hidden="true">⌄</span></button>
+          <div class="theme-menu" id="theme-menu" hidden>
+            <p class="theme-menu-title">Pick your mood</p>
+            <button type="button" data-theme-choice="barbie" aria-pressed="true"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F496.svg" alt="" /></span><span class="theme-option-copy"><strong>Barbie</strong><small>Pink, sparkly & bold</small></span></button>
+            <button type="button" data-theme-choice="wizarding" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F9D9.svg" alt="" /></span><span class="theme-option-copy"><strong>Harry Potter</strong><small>Enchanted night & gold</small></span></button>
+            <button type="button" data-theme-choice="christmas" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F384.svg" alt="" /></span><span class="theme-option-copy"><strong>Christmas</strong><small>Evergreen, snowy & bright</small></span></button>
+          </div>
+        </div>
       </div>
     </header>
 
-    <main id="top">
-      <section class="hero container">
+    <main class="page-shell">
+      <section class="hero container landing-hero">
         <div class="hero-copy">
-          <p class="eyebrow">Designer • Builder • Problem-solver</p>
-          <h1>Hi, I’m Your Name.</h1>
+          <p class="eyebrow">SDE II • Backend Systems • AI Engineer</p>
+          <h1>Building reliable systems for payments, scale, and practical AI.</h1>
           <p class="lead">
-            I create thoughtful digital experiences that feel simple, useful, and genuinely human.
-            I love turning ideas into clear products, polished systems, and memorable user journeys.
+            I’m Preeti, a Software Development Engineer II at Amazon. I build distributed backend systems and payment infrastructure, and explore AI-enabled workflows that help teams improve reliability and ship more effectively.
           </p>
           <div class="cta-row">
-            <a class="button primary" href="#work">View my work</a>
-            <a class="button secondary" href="#contact">Let’s connect</a>
+            <a class="button primary" href="experience.html">View my experience</a>
+            <a class="button secondary" href="contact.html">Let’s connect</a>
           </div>
           <ul class="mini-stats" aria-label="Highlights">
-            <li><strong>+6</strong><span>Years building</span></li>
-            <li><strong>12</strong><span>Projects shipped</span></li>
-            <li><strong>3</strong><span>Core focus areas</span></li>
+            <li><strong>2+</strong><span>Years at scale</span></li>
+            <li><strong>95%+</strong><span>Quality coverage</span></li>
+            <li><strong>AI-first</strong><span>RAG, agents, workflows</span></li>
           </ul>
         </div>
 
         <div class="hero-card">
-          <div class="badge">Currently exploring</div>
+          <div class="badge">Selected strengths</div>
           <div class="card-stack">
             <div class="stack-card main">
-              <span class="label">Focus</span>
-              <h3>Product design & digital experiences</h3>
+              <span class="label">Core stack</span>
+              <h3>Java • Python • TypeScript • AWS • Microservices • GenAI</h3>
             </div>
             <div class="stack-card secondary">
-              <span class="label">What I care about</span>
-              <p>Clarity, craft, systems, and getting the details right.</p>
+              <span class="label">How I work</span>
+              <p>I build products that are resilient under load, measurable in business impact, and useful enough to be adopted by real teams.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="about" class="container section">
+      <section class="container section compact-section">
         <div class="section-heading">
-          <p class="eyebrow">About</p>
-          <h2>Who I am</h2>
+          <p class="eyebrow">Why this matters</p>
+          <h2>High-impact engineering, not just code.</h2>
         </div>
 
-        <div class="about-grid">
-          <div class="about-copy card">
-            <p>
-              I’m a thoughtful creative and builder who enjoys shaping ideas into products that are both
-              useful and beautiful. My work sits at the intersection of design, communication, and product thinking.
-            </p>
-            <p>
-              I’m happiest when I’m solving unclear problems, making systems easier to understand, and helping
-              teams create experiences people actually enjoy using.
-            </p>
+        <div class="visual-showcase">
+          <div class="photo-stack" aria-label="Visual story of Preeti's work">
+            <figure class="photo-card photo-card-large">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                alt="Developer at a laptop working on systems and code"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="photo-card photo-card-small">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+                alt="Creative team collaborating around a table"
+                loading="lazy"
+              />
+            </figure>
           </div>
 
-          <div class="info-card card">
-            <h3>What I do</h3>
-            <ul>
-              <li>Design polished digital experiences</li>
-              <li>Turn ideas into clear product direction</li>
-              <li>Build simple, scalable systems</li>
-              <li>Collaborate with teams to ship better work</li>
+          <div class="visual-copy">
+            <p class="eyebrow">My world</p>
+            <h2>Where systems thinking meets product intuition.</h2>
+            <p>
+              I like working at the edge of reliability and innovation: backend architecture, payment systems, AI-enabled tooling, and the kind of problem-solving that makes products feel effortless to users.
+            </p>
+            <ul class="mini-list">
+              <li>Product-minded engineering with measurable business impact</li>
+              <li>Backend systems built for scale, trust, and resilience</li>
+              <li>AI-driven workflows that support speed without compromising quality</li>
             </ul>
           </div>
         </div>
-      </section>
 
-      <section id="work" class="container section">
-        <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2>My work</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item card">
-            <div class="meta">
-              <span class="role">Senior Product Designer</span>
-              <span class="date">2022 — Present</span>
-            </div>
-            <h3>Company Name</h3>
-            <p>
-              Lead strategic design work for customer-facing experiences, turning complex workflows into smoother,
-              more intuitive journeys.
-            </p>
+        <div class="feature-grid">
+          <article class="feature-card card">
+            <span class="tag">Systems</span>
+            <h3>Built for scale</h3>
+            <p>I design reliable backend services that support payment flows, scale customer experiences, and keep critical systems stable under pressure.</p>
           </article>
 
-          <article class="timeline-item card">
-            <div class="meta">
-              <span class="role">Product Designer</span>
-              <span class="date">2019 — 2022</span>
-            </div>
-            <h3>Another Company</h3>
-            <p>
-              Designed onboarding, conversion, and growth experiences while partnering closely with product and engineering teams.
-            </p>
+          <article class="feature-card card">
+            <span class="tag">Business impact</span>
+            <h3>Customer-facing value</h3>
+            <p>From launch execution and migration strategy to eligibility architecture, I focus on work that improves conversion, reliability, and operational efficiency.</p>
           </article>
 
-          <article class="timeline-item card">
-            <div class="meta">
-              <span class="role">Designer / Creative</span>
-              <span class="date">2016 — 2019</span>
-            </div>
-            <h3>Earlier Role</h3>
-            <p>
-              Built brand and digital assets, developed visual systems, and helped turn marketing ideas into cohesive experiences.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="love" class="container section">
-        <div class="section-heading">
-          <p class="eyebrow">Interests</p>
-          <h2>What I love</h2>
-        </div>
-
-        <div class="love-grid">
-          <article class="love-card card">
-            <span class="tag">Creative</span>
-            <h3>Designing meaningful experiences</h3>
-            <p>I enjoy making things that feel intentional, warm, and easy to navigate.</p>
-          </article>
-
-          <article class="love-card card">
-            <span class="tag">Learning</span>
-            <h3>Exploring new ideas</h3>
-            <p>I love staying curious, reading widely, and learning from people with different perspectives.</p>
-          </article>
-
-          <article class="love-card card">
-            <span class="tag">Life</span>
-            <h3>Good coffee and thoughtful conversations</h3>
-            <p>Some of my best inspiration comes from real-life conversations, creative communities, and calm routines.</p>
+          <article class="feature-card card">
+            <span class="tag">AI</span>
+            <h3>Practical GenAI</h3>
+            <p>I explore LLMs, agents, RAG, and model-backed workflows to reduce operational friction and improve the way teams investigate and ship.</p>
           </article>
         </div>
       </section>
     </main>
 
-    <footer id="contact" class="site-footer">
+    <footer class="site-footer">
       <div class="container footer-wrap">
         <div>
           <p class="eyebrow">Let’s work together</p>
           <h2>Say hello.</h2>
         </div>
-        <a class="button primary" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:singhpreety1008@gmail.com">singhpreety1008@gmail.com</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/preety-singh-327650202" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="button secondary" href="https://github.com/CodeWithProperry" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
       </div>
-      <p class="copyright">© <span id="year"></span> Your Name</p>
+      <p class="copyright">© <span id="year"></span> Preeti</p>
     </footer>
 
     <script src="script.js"></script>

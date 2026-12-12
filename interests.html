@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="barbie">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interests | Preeti</title>
+    <meta name="description" content="Interests and values of Preeti — systems engineering, AI, and continuous learning." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <video class="theme-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <img class="wizarding-illustration" src="assets/wizarding-scene.svg" alt="" aria-hidden="true" />
+    <img class="theme-illustration christmas-illustration" src="assets/christmas-scene.svg" alt="" aria-hidden="true" />
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Preeti, home">Preeti</a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html">Projects</a>
+          <a href="interests.html" aria-current="page">Interests</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="theme-picker">
+          <button class="theme-toggle" type="button" aria-expanded="false" aria-controls="theme-menu"><span aria-hidden="true">🎨</span> Themes <span class="theme-current" data-current-theme>Barbie</span><span class="theme-chevron" aria-hidden="true">⌄</span></button>
+          <div class="theme-menu" id="theme-menu" hidden>
+            <p class="theme-menu-title">Pick your mood</p>
+            <button type="button" data-theme-choice="barbie" aria-pressed="true"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F496.svg" alt="" /></span><span class="theme-option-copy"><strong>Barbie</strong><small>Pink, sparkly & bold</small></span></button>
+            <button type="button" data-theme-choice="wizarding" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F9D9.svg" alt="" /></span><span class="theme-option-copy"><strong>Harry Potter</strong><small>Enchanted night & gold</small></span></button>
+            <button type="button" data-theme-choice="christmas" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F384.svg" alt="" /></span><span class="theme-option-copy"><strong>Christmas</strong><small>Evergreen, snowy & bright</small></span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section class="page-hero">
+        <p class="eyebrow">Beyond the IDE</p>
+        <h1>A few things that make me, me.</h1>
+        <p class="lead">A mix of curiosity, creativity, good food, and time outdoors keeps life interesting beyond engineering.</p>
+      </section>
+
+      <section class="page-content interest-grid">
+        <article class="interest-card card">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="Shelves of books in a quiet library" loading="lazy" />
+          <div class="interest-copy">
+            <span class="tag">Reading</span>
+            <h2>Always room for a new perspective</h2>
+            <p>I enjoy making time to read, follow an idea, and come away seeing something a little differently.</p>
+          </div>
+        </article>
+
+        <article class="interest-card card">
+          <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=80" alt="Microphone and headphones for listening to a podcast" loading="lazy" />
+          <div class="interest-copy">
+            <span class="tag">Business & ideas</span>
+            <h2>Curious about how things grow</h2>
+            <p>I like listening to business podcasts and learning how good ideas become useful products and sustainable businesses.</p>
+          </div>
+        </article>
+
+        <article class="interest-card card">
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=80" alt="Bright home kitchen prepared for cooking" loading="lazy" />
+          <div class="interest-copy">
+            <span class="tag">Cooking & food</span>
+            <h2>Good food, good reset</h2>
+            <p>I enjoy cooking and exploring food; it is a welcome change of pace from screens and systems.</p>
+          </div>
+        </article>
+
+        <article class="interest-card card">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Open mountain landscape under a clear sky" loading="lazy" />
+          <div class="interest-copy">
+            <span class="tag">Outdoors & staying active</span>
+            <h2>Make space to move</h2>
+            <p>Getting active and spending time outdoors helps me reset, recharge, and return with a clearer head.</p>
+          </div>
+        </article>
+
+        <article class="interest-card card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Musician performing under warm stage lights" loading="lazy" />
+          <div class="interest-copy">
+            <span class="tag">Music</span>
+            <h2>A soundtrack for every mood</h2>
+            <p>Music is one of my favorite ways to unwind, find a little energy, or simply enjoy the moment.</p>
+          </div>
+        </article>
+
+        <article class="interest-card card interest-ambition">
+          <div class="interest-copy">
+            <span class="tag">Someday</span>
+            <h2>I’d love to build a product of my own.</h2>
+            <p>I’m interested in the business behind products: finding a real need, shaping an idea, and making something people choose to use. It’s an ambition I hope to pursue.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p class="eyebrow">Let’s work together</p>
+          <h2>Say hello.</h2>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:singhpreety1008@gmail.com">singhpreety1008@gmail.com</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/preety-singh-327650202" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> Preeti</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

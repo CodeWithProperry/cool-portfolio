@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" fill="none">
+  <defs>
+    <linearGradient id="train" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f0bd72"/>
+      <stop offset=".45" stop-color="#a34247"/>
+      <stop offset="1" stop-color="#552942"/>
+    </linearGradient>
+    <linearGradient id="hat" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#bc8e50"/>
+      <stop offset="1" stop-color="#543b6d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#f7d58e" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f7d58e" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <g opacity=".56" fill="#c6a9dc">
+    <path d="m585 226 48-122 48 122v52h-96z"/>
+    <path d="m653 228 59-167 59 167v74H653z"/>
+    <path d="m739 225 48-124 48 124v56h-96z"/>
+    <path d="m817 244 38-92 38 92v43h-76z"/>
+    <path d="M555 253h402v79H555z"/>
+    <path d="m570 253 16-32 16 32m102 0 18-40 18 40m108 0 16-34 16 34" fill="#e1c2ed"/>
+    <path d="M676 280h15v28h-15zm85-3h15v31h-15zm94 4h15v27h-15z" fill="#f3cf83"/>
+  </g>
+  <g fill="#f6d58f">
+    <circle cx="634" cy="120" r="4"/>
+    <circle cx="713" cy="101" r="5"/>
+    <circle cx="789" cy="146" r="4"/>
+    <circle cx="878" cy="119" r="5"/>
+  </g>
+  <g fill="#f6d58f" opacity=".8">
+    <path d="m518 105 5 13 13 5-13 5-5 13-5-13-13-5 13-5zm274-54 4 10 10 4-10 4-4 10-4-10-10-4 10-4zm116 102 5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+  </g>
+
+  <path d="M0 323h1000" stroke="#e6bf7b" stroke-width="7"/>
+  <path d="M0 344h1000" stroke="#a78356" stroke-width="4"/>
+  <path d="M18 322v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22m48-22v22" stroke="#cfaa71" stroke-width="5"/>
+
+  <g transform="translate(760 90)">
+    <circle cx="0" cy="0" r="74" fill="url(#glow)" filter="url(#soft-glow)"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 4 -14; -3 -20; 0 0" dur="4s" repeatCount="indefinite"/>
+      <path d="M-54 24c17-17 37-54 55-88 14 31 30 55 54 84-26 20-78 20-109 4Z" fill="url(#hat)" stroke="#f1cf8b" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-63 25c27-15 93-15 125 0 10 5 8 15-3 19-32 13-86 13-119 0-12-5-14-14-3-19Z" fill="#392846" stroke="#e7c783" stroke-width="5"/>
+      <path d="M-33 16c14 8 39 11 67 5" stroke="#f2d794" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="27" cy="17" r="6" fill="#ffdd88"/>
+    </g>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="1120 0; -440 0" dur="10s" repeatCount="indefinite"/>
+    <g transform="translate(0 0)">
+      <path d="M88 287h70l27 17h342v49H88z" fill="url(#train)" stroke="#f2ce86" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M156 284h43l20 20h-54z" fill="#f3d48f"/>
+      <path d="M97 265h26v23H97z" fill="#dfb569"/>
+      <path d="M120 239h42v35h-42z" fill="#9c4644" stroke="#f1cf8b" stroke-width="4"/>
+      <path d="M128 219h27v24h-27z" fill="#54354f"/>
+      <path d="M135 210h13v13h-13z" fill="#e9c47d"/>
+      <path d="M133 210h17" stroke="#e8c67f" stroke-width="5"/>
+      <path d="M166 248h29v28h-29zm55 0h29v28h-29zm55 0h29v28h-29z" fill="#f1ce89" stroke="#63374d" stroke-width="4"/>
+      <path d="M177 258h8m46 0h8m46 0h8" stroke="#fff0bd" stroke-width="4" stroke-linecap="round"/>
+      <path d="M199 302h357" stroke="#f0c77b" stroke-width="5"/>
+      <circle cx="124" cy="340" r="21" fill="#30263a" stroke="#e8c77e" stroke-width="6"/>
+      <circle cx="124" cy="340" r="7" fill="#dfa95c"/>
+      <circle cx="184" cy="340" r="21" fill="#30263a" stroke="#e8c77e" stroke-width="6"/>
+      <circle cx="184" cy="340" r="7" fill="#dfa95c"/>
+      <circle cx="245" cy="340" r="21" fill="#30263a" stroke="#e8c77e" stroke-width="6"/>
+      <circle cx="245" cy="340" r="7" fill="#dfa95c"/>
+      <circle cx="302" cy="340" r="17" fill="#30263a" stroke="#e8c77e" stroke-width="5"/>
+      <circle cx="302" cy="340" r="5" fill="#dfa95c"/>
+      <circle cx="358" cy="340" r="17" fill="#30263a" stroke="#e8c77e" stroke-width="5"/>
+      <circle cx="358" cy="340" r="5" fill="#dfa95c"/>
+      <circle cx="414" cy="340" r="17" fill="#30263a" stroke="#e8c77e" stroke-width="5"/>
+      <circle cx="414" cy="340" r="5" fill="#dfa95c"/>
+      <path d="M112 231h57" stroke="#f4d18a" stroke-width="4"/>
+      <circle cx="166" cy="290" r="9" fill="#fff2b0"/>
+      <text x="330" y="323" fill="#fff1ce" font-family="Georgia,serif" font-size="15" font-weight="bold" letter-spacing="3">WIZARDING EXPRESS</text>
+      <g fill="#eee2ff" opacity=".48">
+        <circle cx="141" cy="185" r="11">
+          <animate attributeName="cy" values="185;143;105" dur="3s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".65;.4;0" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="132" cy="175" r="8">
+          <animate attributeName="cy" values="175;133;92" dur="3s" begin="-.9s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".55;.35;0" dur="3s" begin="-.9s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="149" cy="180" r="7">
+          <animate attributeName="cy" values="180;138;98" dur="3s" begin="-1.7s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".5;.3;0" dur="3s" begin="-1.7s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+  </g>
+</svg>

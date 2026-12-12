@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="barbie">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experience | Preeti</title>
+    <meta name="description" content="Work experience of Preeti, including Amazon roles and engineering impact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <video class="theme-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <img class="wizarding-illustration" src="assets/wizarding-scene.svg" alt="" aria-hidden="true" />
+    <img class="theme-illustration christmas-illustration" src="assets/christmas-scene.svg" alt="" aria-hidden="true" />
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Preeti, home">Preeti</a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="experience.html" aria-current="page">Experience</a>
+          <a href="projects.html">Projects</a>
+          <a href="interests.html">Interests</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="theme-picker">
+          <button class="theme-toggle" type="button" aria-expanded="false" aria-controls="theme-menu"><span aria-hidden="true">🎨</span> Themes <span class="theme-current" data-current-theme>Barbie</span><span class="theme-chevron" aria-hidden="true">⌄</span></button>
+          <div class="theme-menu" id="theme-menu" hidden>
+            <p class="theme-menu-title">Pick your mood</p>
+            <button type="button" data-theme-choice="barbie" aria-pressed="true"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F496.svg" alt="" /></span><span class="theme-option-copy"><strong>Barbie</strong><small>Pink, sparkly & bold</small></span></button>
+            <button type="button" data-theme-choice="wizarding" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F9D9.svg" alt="" /></span><span class="theme-option-copy"><strong>Harry Potter</strong><small>Enchanted night & gold</small></span></button>
+            <button type="button" data-theme-choice="christmas" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F384.svg" alt="" /></span><span class="theme-option-copy"><strong>Christmas</strong><small>Evergreen, snowy & bright</small></span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section class="page-hero">
+        <p class="eyebrow">Experience</p>
+        <h1>My work</h1>
+      </section>
+
+      <section class="page-content">
+        <div class="timeline">
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Software Development Engineer II</span>
+              <span class="date">Jul 2026 — Present</span>
+            </div>
+            <h3>Amazon • Prime Video Payments</h3>
+            <p>
+              Led the launch of Bizum across Prime Video offer types, a business-critical payment integration projected to drive $12.6M annualized revenue and increase e-commerce payment coverage by 15%. I designed and shipped the end-to-end rollout across payment offer types, with strong emphasis on production readiness, risk mitigation, and measurable business impact.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Built and shipped:</strong> payment launch capability across multiple offer types and customer flows.</li>
+              <li><strong>Platform contribution:</strong> drove GenAI adoption across payments by building AI agents and RAG-based knowledge systems for incident investigation, operational runbooks, and test planning.</li>
+              <li><strong>Quality bar:</strong> increased test coverage to 95%+ with automated quality gates in the release pipeline for critical services.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Software Development Engineer I</span>
+              <span class="date">Aug 2024 — Jun 2026</span>
+            </div>
+            <h3>Amazon • Prime Video Payments</h3>
+            <p>
+              Owned the end-to-end launch of a new international payment method for Prime subscriptions across three checkout microservices. I also designed a configurable payment-eligibility platform that replaced hardcoded logic and reduced market launch timelines from weeks to days.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Backend systems:</strong> built and evolved checkout and payment-eligibility flows in a distributed microservice environment.</li>
+              <li><strong>Architecture:</strong> introduced configurable, reusable eligibility logic to support faster regional expansion and lower operational complexity.</li>
+              <li><strong>Reliability:</strong> led a zero-downtime data model migration using shadow testing and backward-compatible rollout strategies for a high-traffic service.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Software Development Engineer Intern</span>
+              <span class="date">May 2023 — Jul 2023</span>
+            </div>
+            <h3>Amazon • Advertising</h3>
+            <p>
+              Re-architected the real-time streaming pipeline of an ad-budgeting system to eliminate lag behind recurring high-severity incidents. I evaluated four alternatives, selected a design 95% cheaper than the other option, and improved operational resilience for the data pipeline.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Data pipeline design:</strong> optimized streaming infrastructure to reduce lag and improve throughput.</li>
+              <li><strong>Cost-performance tradeoff:</strong> made architecture decisions grounded in system constraints, reliability, and cost efficiency.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="meta">
+              <span class="role">Hackathon Achievements</span>
+              <span class="date">2025 — 2026</span>
+            </div>
+            <h3>GenAI and AI system prototyping</h3>
+            <p>
+              Built and competed with AI-first projects in Amazon’s internal hackathons, including a Bedrock-powered MCP assistant and a semantic voice search system for TV experiences. These projects focused on real product utility, system design, and AI workflow integration rather than surface-level demos.
+            </p>
+            <ul class="meta-list">
+              <li><strong>2025:</strong> 3rd out of ~15 teams in the PV Payments GenAI Hackathon; built an MCP-based AI assistant on Amazon Bedrock that recommends next actions based on past incident tickets.</li>
+              <li><strong>2026:</strong> 10th of 42 teams in the PV Commerce AI Hackathon; built two GenAI products in one day, including semantic voice search and AI-generated spatial audio workflows.</li>
+              <li><strong>Technical stack:</strong> Python, Amazon SageMaker, SAM Audio, LLMs, semantic search, MCP, RAG, and deployed ML workflows on GPU-backed infrastructure.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p class="eyebrow">Let’s work together</p>
+          <h2>Say hello.</h2>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:singhpreety1008@gmail.com">singhpreety1008@gmail.com</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/preety-singh-327650202" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> Preeti</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

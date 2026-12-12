@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="barbie">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Preeti</title>
+    <meta name="description" content="Project highlights of Preeti, including GenAI hackathon work and voice-search systems." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <video class="theme-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <img class="wizarding-illustration" src="assets/wizarding-scene.svg" alt="" aria-hidden="true" />
+    <img class="theme-illustration christmas-illustration" src="assets/christmas-scene.svg" alt="" aria-hidden="true" />
+
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Preeti, home">Preeti</a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="experience.html">Experience</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="interests.html">Interests</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="theme-picker">
+          <button class="theme-toggle" type="button" aria-expanded="false" aria-controls="theme-menu"><span aria-hidden="true">🎨</span> Themes <span class="theme-current" data-current-theme>Barbie</span><span class="theme-chevron" aria-hidden="true">⌄</span></button>
+          <div class="theme-menu" id="theme-menu" hidden>
+            <p class="theme-menu-title">Pick your mood</p>
+            <button type="button" data-theme-choice="barbie" aria-pressed="true"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F496.svg" alt="" /></span><span class="theme-option-copy"><strong>Barbie</strong><small>Pink, sparkly & bold</small></span></button>
+            <button type="button" data-theme-choice="wizarding" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F9D9.svg" alt="" /></span><span class="theme-option-copy"><strong>Harry Potter</strong><small>Enchanted night & gold</small></span></button>
+            <button type="button" data-theme-choice="christmas" aria-pressed="false"><span class="theme-option-icon" aria-hidden="true"><img src="assets/openmoji/1F384.svg" alt="" /></span><span class="theme-option-copy"><strong>Christmas</strong><small>Evergreen, snowy & bright</small></span></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container page-shell">
+      <section class="page-hero">
+        <p class="eyebrow">Selected work</p>
+        <h1>Engineering decisions with measurable outcomes.</h1>
+        <p class="lead">A closer look at the problems, trade-offs, and results behind my work. Company work is described at a high level.</p>
+      </section>
+
+      <section class="page-content case-study-list">
+        <article class="case-study card">
+          <div class="case-study-heading">
+            <span class="tag">Prime Video Payments · SDE II</span>
+            <h2>Launching Bizum across Prime Video</h2>
+            <p>Led the end-to-end rollout of a new payment method across Prime Video offer types, balancing customer reach with production readiness.</p>
+          </div>
+          <div class="case-study-points">
+            <div><h3>Challenge</h3><p>Extend payment support across multiple offer types while managing launch risk in a business-critical checkout experience.</p></div>
+            <div><h3>Approach</h3><p>Owned the launch plan, integration execution, risk mitigation, and production-readiness work across the rollout.</p></div>
+            <div><h3>Outcome</h3><p>Projected $12.6M in annualized revenue and a 15% increase in e-commerce payment coverage.</p></div>
+          </div>
+        </article>
+
+        <article class="case-study card">
+          <div class="case-study-heading">
+            <span class="tag">Payments platform</span>
+            <h2>Reducing payment-market launch time from weeks to days</h2>
+            <p>Designed a configurable eligibility platform to replace hardcoded rules in payment and billing flows.</p>
+          </div>
+          <div class="case-study-points">
+            <div><h3>Challenge</h3><p>Regional payment launches depended on code changes to business rules, increasing lead time and operational effort.</p></div>
+            <div><h3>Approach</h3><p>Built reusable, configurable eligibility logic and supported it with a zero-downtime data-model migration using shadow testing and backward-compatible rollout.</p></div>
+            <div><h3>Outcome</h3><p>Reduced market launch timelines from weeks to days while making eligibility behavior easier to extend.</p></div>
+          </div>
+        </article>
+
+        <article class="case-study card">
+          <div class="case-study-heading">
+            <span class="tag">GenAI hackathon · 3rd of ~15 teams</span>
+            <h2>An MCP assistant for incident investigation</h2>
+            <p>Prototyped an assistant that uses past incident knowledge to help engineers investigate operational issues.</p>
+          </div>
+          <div class="case-study-points">
+            <div><h3>Challenge</h3><p>Relevant incident history and runbook guidance can be difficult to find quickly during an investigation.</p></div>
+            <div><h3>Approach</h3><p>Built an MCP-based assistant on Amazon Bedrock with RAG over prior incident tickets to surface related cases and recommended next actions.</p></div>
+            <div><h3>Outcome</h3><p>Placed 3rd among about 15 teams in the 2025 Prime Video Payments GenAI Hackathon.</p></div>
+          </div>
+        </article>
+
+        <article class="case-study card">
+          <div class="case-study-heading">
+            <span class="tag">Streaming architecture · Internship</span>
+            <h2>Reworking a lagging real-time ad pipeline</h2>
+            <p>Evaluated architecture options for an ad-budgeting stream-processing system affected by recurring high-severity incidents.</p>
+          </div>
+          <div class="case-study-points">
+            <div><h3>Challenge</h3><p>Reduce streaming lag and improve operational resilience without choosing an unnecessarily expensive design.</p></div>
+            <div><h3>Approach</h3><p>Compared four alternatives against system needs, reliability, and cost before recommending a revised pipeline architecture.</p></div>
+            <div><h3>Outcome</h3><p>The selected design was 95% cheaper than the alternative evaluated and addressed the pipeline-lag problem.</p></div>
+          </div>
+        </article>
+
+        <article class="case-study card">
+          <div class="case-study-heading">
+            <span class="tag">Commerce AI hackathon · 10th of 42 teams</span>
+            <h2>Prototyping more natural discovery for TV</h2>
+            <p>Built a semantic voice-search experience that goes beyond exact keyword matching and uses viewing history to personalize discovery.</p>
+          </div>
+          <div class="case-study-points">
+            <div><h3>Challenge</h3><p>Help viewers express what they want to watch naturally, rather than requiring exact title or keyword matches.</p></div>
+            <div><h3>Approach</h3><p>Prototyped intent-aware semantic search and personalized results; the hackathon sprint also explored AI-generated spatial audio.</p></div>
+            <div><h3>Outcome</h3><p>Built two GenAI product prototypes in one day and placed 10th among 42 teams in the 2026 Prime Video Commerce AI Hackathon.</p></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p class="eyebrow">Let’s work together</p>
+          <h2>Say hello.</h2>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:singhpreety1008@gmail.com">singhpreety1008@gmail.com</a>
+          <a class="button secondary" href="https://github.com/CodeWithProperry" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> Preeti</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

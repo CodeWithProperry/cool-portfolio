@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="winter-sky" x1="600" x2="600" y1="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122650" stop-opacity=".96"/>
+      <stop offset=".62" stop-color="#345a86" stop-opacity=".91"/>
+      <stop offset="1" stop-color="#6482a0" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="fir" x1="0" x2="0" y1="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#427b68"/>
+      <stop offset="1" stop-color="#17483f"/>
+    </linearGradient>
+    <linearGradient id="sleigh" x1="0" x2="1" y1="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9515e"/>
+      <stop offset="1" stop-color="#8f263f"/>
+    </linearGradient>
+    <radialGradient id="moonlight">
+      <stop stop-color="#f6fbff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#c5e1ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft-light" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <g id="reindeer">
+      <path d="M12 42c8-13 25-18 40-12l13 7-5 18-21 7-24-5z" fill="#9a6446" stroke="#f3d9b4" stroke-width="2.5"/>
+      <path d="m43 38 8-20 15-6 10 5 1 17-11 13-14-2z" fill="#ae7955" stroke="#f3d9b4" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="m61 15-5-8 9 5m5 1 3-9 3 10" stroke="#c28c64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="m64 13 1-9m4 8 5-10m-3 9 8-5m-8 7 9 1" stroke="#dfc18d" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M15 39 5 32m2 0 1-8m3 8-5-3" stroke="#d7bb8d" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M19 54 15 74m15-14-2 16m25-21 4 19m6-24 8 18" stroke="#8e5b42" stroke-width="4" stroke-linecap="round"/>
+      <path d="m19 74-5 2m14 0 5 1m24-3 5 2m9-4 5 2" stroke="#ead5b1" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="m14 41 13 1m-6-4 10 3" stroke="#f0d7b4" stroke-opacity=".62" stroke-width="2"/>
+      <circle cx="69" cy="24" r="2" fill="#302b33"/>
+      <path d="m75 34 8-1-6 5-5-1z" fill="#542f32"/>
+      <path d="M47 36c4-5 10-7 16-6" stroke="#e9c99c" stroke-width="2"/>
+      <path d="M43 40c5 4 12 6 19 5" stroke="#ead3b1" stroke-width="2"/>
+      <path d="m18 30 3-7 4 7m-1 0 3-8 4 8m-2 1 4-7 4 8" stroke="#d33e4f" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <path d="M0 0h1200v720H0z" fill="url(#winter-sky)"/>
+  <circle cx="605" cy="311" r="320" fill="url(#moonlight)"/>
+  <circle cx="1000" cy="119" r="58" fill="#f3f5e9" opacity=".8"/>
+  <circle cx="1024" cy="96" r="58" fill="#253b62" opacity=".9"/>
+
+  <g fill="#f3f7ff" opacity=".8">
+    <circle cx="92" cy="92" r="2"/><circle cx="198" cy="182" r="2.5"/>
+    <circle cx="312" cy="82" r="2"/><circle cx="440" cy="150" r="2.5"/>
+    <circle cx="587" cy="69" r="2"/><circle cx="722" cy="120" r="2.5"/>
+    <circle cx="854" cy="59" r="2"/><circle cx="1124" cy="195" r="2"/>
+    <path d="m360 229 4 11 11 4-11 4-4 11-4-11-11-4 11-4zm573-105 3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+  </g>
+
+  <path d="M0 562c158-55 283-23 440 15s277 28 421-1 239-55 339-16v160H0z" fill="#29485b" opacity=".83"/>
+  <path d="M0 627c168-47 290-16 453 17s296 23 433-4 218-48 314-18v98H0z" fill="#eaf3f8" opacity=".9"/>
+  <path d="M0 646c188-27 333 31 505 27s409-42 695-3v50H0z" fill="#fff" opacity=".7"/>
+
+  <g transform="translate(1010 235)">
+    <path d="M-16 342h32v61h-32z" fill="#73503e"/>
+    <path d="m0 0 73 121H-73zm0 69 102 139H-102zm0 83 133 156h-266z" fill="url(#fir)" stroke="#d5e6e1" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-50 86h100m-73 89h146m-174 91h202" stroke="#ecf7f5" stroke-width="8" stroke-linecap="round" opacity=".78"/>
+    <path d="M-48 122c27 11 70 11 96 0m-123 88c41 15 105 15 146 0m-181 92c51 17 141 17 192 0" stroke="#eaf4ee" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+    <path d="m0-31 10 21 24 3-18 16 5 24-21-12-21 12 5-24-18-16 24-3z" fill="#ffe59e" stroke="#fff4cc" stroke-width="3">
+      <animate attributeName="opacity" values=".65;1;.7" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <g fill="#f6cb78" stroke="#fff0c7" stroke-width="3">
+      <circle cx="-24" cy="101" r="9"><animate attributeName="fill" values="#d95660;#f6cb78;#d95660" dur="2.1s" repeatCount="indefinite"/></circle>
+      <circle cx="36" cy="154" r="9"/>
+      <circle cx="-55" cy="191" r="9"/>
+      <circle cx="60" cy="231" r="10"><animate attributeName="fill" values="#f6cb78;#d95660;#f6cb78" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="-18" cy="264" r="10"/>
+      <circle cx="29" cy="307" r="9"/>
+      <circle cx="-78" cy="274" r="8"/>
+      <circle cx="83" cy="288" r="8"/>
+    </g>
+    <g fill="#fff4c4">
+      <circle cx="-9" cy="73" r="5"><animate attributeName="opacity" values=".3;1;.3" dur="1.3s" repeatCount="indefinite"/></circle>
+      <circle cx="65" cy="180" r="5"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="-72" cy="230" r="5"><animate attributeName="opacity" values=".3;1;.3" dur="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="8" cy="236" r="5"><animate attributeName="opacity" values="1;.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="49" cy="327" r="5"><animate attributeName="opacity" values=".3;1;.3" dur="1.8s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#f8e3b2" stroke-width="3" stroke-linecap="round">
+    <path d="M279 346c44-30 85-31 118-10m-118 82c43-30 85-31 118-10m-118 83c43-30 85-31 118-10"/>
+    <path d="M279 346c44-30 85-31 118-10m-118 82c43-30 85-31 118-10m-118 83c43-30 85-31 118-10" stroke-dasharray="5 7"/>
+  </g>
+
+  <g>
+    <use href="#reindeer" transform="translate(365 256) scale(.8)"/>
+    <use href="#reindeer" transform="translate(440 256) scale(.8)"/>
+    <use href="#reindeer" transform="translate(515 256) scale(.8)"/>
+    <use href="#reindeer" transform="translate(590 256) scale(.8)"/>
+    <use href="#reindeer" transform="translate(665 256) scale(.8)"/>
+    <use href="#reindeer" transform="translate(740 256) scale(.8)"/>
+    <use href="#reindeer" transform="translate(365 369) scale(.8)"/>
+    <use href="#reindeer" transform="translate(440 369) scale(.8)"/>
+    <use href="#reindeer" transform="translate(515 369) scale(.8)"/>
+    <use href="#reindeer" transform="translate(590 369) scale(.8)"/>
+    <use href="#reindeer" transform="translate(665 369) scale(.8)"/>
+    <use href="#reindeer" transform="translate(740 369) scale(.8)"/>
+    <circle cx="427" cy="279" r="5" fill="#ed4757"><animate attributeName="opacity" values=".4;1;.4" dur="1.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g transform="translate(124 321)">
+    <path d="M11 92h174l-15 32H45c-27 0-43-13-34-32Z" fill="url(#sleigh)" stroke="#f8d78e" stroke-width="5"/>
+    <path d="M24 89c13 24 37 37 74 37h67m-133 4c18 20 53 24 91 15l41-10" stroke="#e8bd70" stroke-width="6" stroke-linecap="round"/>
+    <path d="M41 78h112v17H41z" fill="#f5d894" stroke="#aa563c" stroke-width="4"/>
+    <path d="M68 75V48h43v30" fill="#913746" stroke="#f1d38f" stroke-width="4"/>
+    <path d="M76 48c4-28 25-39 47-31 16 6 20 22 17 42-19 6-43 5-64-11z" fill="#ecc4a1"/>
+    <path d="M75 48c-1-31 22-47 48-38 15 5 21 18 18 31-14-7-32-7-47 4z" fill="#c24450"/>
+    <path d="M83 11h49l-7-12H97z" fill="#d94d58"/>
+    <circle cx="130" cy="-2" r="9" fill="#fff7ec"/>
+    <path d="M79 54c17 25 43 23 59 0-4 25-13 35-30 35S82 77 79 54z" fill="#fff2e4"/>
+    <circle cx="102" cy="38" r="2.5" fill="#423239"/>
+    <path d="m99 66 8 4 8-4" stroke="#a95455" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28 34h35v34H28z" fill="#d74e5c" stroke="#f8e1ae" stroke-width="3"/>
+    <path d="M44 34v34m-16-18h35" stroke="#f8e1ae" stroke-width="5"/>
+    <path d="M18 88c-17 1-25-10-19-20 4-6 14-7 23-5" stroke="#f5d894" stroke-width="4"/>
+    <circle cx="70" cy="98" r="5" fill="#fff1b7"><animate attributeName="opacity" values=".3;1;.3" dur="1.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g fill="#fff" opacity=".94">
+    <circle cx="62" cy="37" r="4"><animate attributeName="cy" values="-20;730" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="141" cy="125" r="3"><animate attributeName="cy" values="-30;730" dur="7s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="238" cy="40" r="5"><animate attributeName="cy" values="-20;730" dur="8s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="329" cy="171" r="3"><animate attributeName="cy" values="-20;730" dur="6.5s" begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="401" cy="41" r="4"><animate attributeName="cy" values="-20;730" dur="7.5s" begin="-5s" repeatCount="indefinite"/></circle>
+    <circle cx="478" cy="190" r="4"><animate attributeName="cy" values="-20;730" dur="8.5s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="559" cy="26" r="3"><animate attributeName="cy" values="-20;730" dur="6.2s" begin="-2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="635" cy="198" r="5"><animate attributeName="cy" values="-20;730" dur="7.2s" begin="-4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="714" cy="24" r="3"><animate attributeName="cy" values="-20;730" dur="6.8s" begin="-1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="795" cy="165" r="4"><animate attributeName="cy" values="-20;730" dur="8s" begin="-6s" repeatCount="indefinite"/></circle>
+    <circle cx="875" cy="38" r="3"><animate attributeName="cy" values="-20;730" dur="7s" begin="-3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1150" cy="85" r="5"><animate attributeName="cy" values="-20;730" dur="8.4s" begin="-2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="34" cy="289" r="3"><animate attributeName="cy" values="230;730" dur="5.5s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="302" r="4"><animate attributeName="cy" values="240;730" dur="6.4s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="533" cy="225" r="3"><animate attributeName="cy" values="160;730" dur="5.8s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="832" cy="298" r="5"><animate attributeName="cy" values="240;730" dur="7.1s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="276" r="3"><animate attributeName="cy" values="200;730" dur="6.7s" begin="-4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="113" cy="461" r="4"><animate attributeName="cy" values="360;730" dur="5.9s" begin="-1s" repeatCount="indefinite"/></circle>
+    <circle cx="282" cy="542" r="3"><animate attributeName="cy" values="400;730" dur="6.9s" begin="-3s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="511" r="4"><animate attributeName="cy" values="380;730" dur="5.7s" begin="-2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="913" cy="488" r="3"><animate attributeName="cy" values="360;730" dur="7.6s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="1143" cy="528" r="4"><animate attributeName="cy" values="400;730" dur="6.3s" begin="-2.1s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
