@@ -23,4 +23,6 @@ castle-and-fireworks clip supplied by the site owner. Verify that all supplied
 clips are licensed for public distribution before publishing or sharing the
 site. Theme-picker icons are from
 [OpenMoji](https://openmoji.org/), licensed under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Photos in
+`assets/images/` are from [Unsplash](https://unsplash.com/), downloaded and
+hosted locally (no hotlinked images).
